@@ -1,0 +1,743 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F27Q84 ]
+[d frameptr 1249 ]
+"225 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/pin_manager.c
+[e E22591 . `uc
+TXQ 0
+]
+[e E22547 . `uc
+CAN_TX_MSG_REQUEST_SUCCESS 0
+CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
+CAN_TX_MSG_REQUEST_BRS_ERROR 2
+CAN_TX_MSG_REQUEST_FIFO_FULL 3
+]
+"125 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[e E22688 . `uc
+CAN_OP_MODE_REQUEST_SUCCESS 0
+CAN_OP_MODE_REQUEST_FAIL 1
+CAN_OP_MODE_SYS_ERROR_OCCURED 2
+]
+[e E22678 . `uc
+CAN_NORMAL_FD_MODE 0
+CAN_DISABLE_MODE 1
+CAN_INTERNAL_LOOPBACK_MODE 2
+CAN_LISTEN_ONLY_MODE 3
+CAN_CONFIGURATION_MODE 4
+CAN_EXTERNAL_LOOPBACK_MODE 5
+CAN_NORMAL_2_0_MODE 6
+CAN_RESTRICTED_OPERATION_MODE 7
+]
+"143
+[e E22668 . `uc
+CAN_2_0_FORMAT 0
+CAN_FD_FORMAT 1
+]
+"144
+[e E22656 . `uc
+CAN_NON_BRS_MODE 0
+CAN_BRS_MODE 1
+]
+"145
+[e E22664 . `uc
+CAN_FRAME_DATA 0
+CAN_FRAME_RTR 1
+]
+"146
+[e E22660 . `uc
+CAN_FRAME_STD 0
+CAN_FRAME_EXT 1
+]
+"147
+[e E22697 . `uc
+DLC_0 0
+DLC_1 1
+DLC_2 2
+DLC_3 3
+DLC_4 4
+DLC_5 5
+DLC_6 6
+DLC_7 7
+DLC_8 8
+DLC_12 9
+DLC_16 10
+DLC_20 11
+DLC_24 12
+DLC_32 13
+DLC_48 14
+DLC_64 15
+]
+"191
+[e E22693 . `uc
+CAN_TX_FIFO_FULL 0
+CAN_TX_FIFO_AVAILABLE 1
+]
+"237
+[e E22672 . `uc
+CAN_TX_MSG_REQUEST_SUCCESS 0
+CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
+CAN_TX_MSG_REQUEST_BRS_ERROR 2
+CAN_TX_MSG_REQUEST_FIFO_FULL 3
+]
+"266
+[e E22716 . `uc
+TXQ 0
+]
+"64 C:\Users\ll790121\MPLABXProjects\HID_R0.X\main.c
+[e E22890 . `uc
+CAN_TX_FIFO_FULL 0
+CAN_TX_FIFO_AVAILABLE 1
+]
+[e E22913 . `uc
+TXQ 0
+]
+"66
+[e E22869 . `uc
+CAN_TX_MSG_REQUEST_SUCCESS 0
+CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
+CAN_TX_MSG_REQUEST_BRS_ERROR 2
+CAN_TX_MSG_REQUEST_FIFO_FULL 3
+]
+"4 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\memcpy.c
+[v _memcpy memcpy `(*.39v  1 e 3 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"16 C:\Users\ll790121\MPLABXProjects\HID_R0.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"87 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
+"103
+[v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
+"120
+[v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
+"151
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E22688  1 e 1 0 ]
+"180
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E22678  1 e 1 0 ]
+[v i2_CAN1_OperationModeGet CAN1_OperationModeGet `(E22678  1 e 1 0 ]
+"186
+[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
+"191
+[v _GetTxFifoStatus GetTxFifoStatus `(E22693  1 s 1 GetTxFifoStatus ]
+"196
+[v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
+"237
+[v _ValidateTransmission ValidateTransmission `(E22672  1 s 1 ValidateTransmission ]
+"266
+[v _CAN1_Transmit CAN1_Transmit `(E22547  1 e 1 0 ]
+"288
+[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E22693  1 e 1 0 ]
+"305
+[v _CAN1_IsRxErrorPassive CAN1_IsRxErrorPassive `(a  1 e 1 0 ]
+"320
+[v _CAN1_IsTxErrorPassive CAN1_IsTxErrorPassive `(a  1 e 1 0 ]
+"52 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+"58
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `IIH(v  1 e 1 0 ]
+"50 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"59
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"73
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+"62 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"168
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+"200
+[v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
+"215
+[v _IOCBF0_SetInterruptHandler IOCBF0_SetInterruptHandler `(v  1 e 1 0 ]
+"222
+[v _IOCBF0_DefaultInterruptHandler IOCBF0_DefaultInterruptHandler `(v  1 e 1 0 ]
+"233
+[v _IOCBF1_ISR IOCBF1_ISR `(v  1 e 1 0 ]
+"248
+[v _IOCBF1_SetInterruptHandler IOCBF1_SetInterruptHandler `(v  1 e 1 0 ]
+"255
+[v _IOCBF1_DefaultInterruptHandler IOCBF1_DefaultInterruptHandler `(v  1 e 1 0 ]
+"266
+[v _IOCBF2_ISR IOCBF2_ISR `(v  1 e 1 0 ]
+"281
+[v _IOCBF2_SetInterruptHandler IOCBF2_SetInterruptHandler `(v  1 e 1 0 ]
+"288
+[v _IOCBF2_DefaultInterruptHandler IOCBF2_DefaultInterruptHandler `(v  1 e 1 0 ]
+"299
+[v _IOCBF3_ISR IOCBF3_ISR `(v  1 e 1 0 ]
+"314
+[v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
+"321
+[v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
+"332
+[v _IOCBF4_ISR IOCBF4_ISR `(v  1 e 1 0 ]
+"347
+[v _IOCBF4_SetInterruptHandler IOCBF4_SetInterruptHandler `(v  1 e 1 0 ]
+"354
+[v _IOCBF4_DefaultInterruptHandler IOCBF4_DefaultInterruptHandler `(v  1 e 1 0 ]
+[s S24 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+"60 C:\Users\ll790121\MPLABXProjects\HID_R0.X/mcc_generated_files/can1.h
+[u S30 . 1 `uc 1 msgfields 1 0 `S24 1 . 1 0 ]
+[s S33 . 7 `ul 1 msgId 4 0 `S30 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v _msg msg `S33  1 e 7 0 ]
+[s S179 . 1 `uc 1 SWIE 1 0 :1:0 
+`uc 1 HLVDIE 1 0 :1:1 
+`uc 1 OSFIE 1 0 :1:2 
+`uc 1 CSWIE 1 0 :1:3 
+`uc 1 TU16AIE 1 0 :1:4 
+`uc 1 CLC1IE 1 0 :1:5 
+`uc 1 CANIE 1 0 :1:6 
+`uc 1 IOCIE 1 0 :1:7 
+]
+"617 C:\Program Files\Microchip\xc8\v2.50\pic\include\proc\pic18f27q84.h
+[u S188 . 1 `S179 1 . 1 0 ]
+[v _PIE0bits PIE0bits `VES188  1 e 1 @1182 ]
+"1338
+[v _PMD0 PMD0 `VEuc  1 e 1 @96 ]
+"1404
+[v _PMD1 PMD1 `VEuc  1 e 1 @97 ]
+"1466
+[v _PMD2 PMD2 `VEuc  1 e 1 @98 ]
+"1513
+[v _PMD3 PMD3 `VEuc  1 e 1 @99 ]
+"1564
+[v _PMD4 PMD4 `VEuc  1 e 1 @100 ]
+[s S815 . 1 `uc 1 SWIF 1 0 :1:0 
+`uc 1 HLVDIF 1 0 :1:1 
+`uc 1 OSFIF 1 0 :1:2 
+`uc 1 CSWIF 1 0 :1:3 
+`uc 1 TU16AIF 1 0 :1:4 
+`uc 1 CLC1IF 1 0 :1:5 
+`uc 1 CANIF 1 0 :1:6 
+`uc 1 IOCIF 1 0 :1:7 
+]
+"1602
+[u S824 . 1 `S815 1 . 1 0 ]
+[v _PIR0bits PIR0bits `VES824  1 e 1 @1198 ]
+"1620
+[v _PMD5 PMD5 `VEuc  1 e 1 @101 ]
+"1677
+[v _PMD6 PMD6 `VEuc  1 e 1 @102 ]
+"1739
+[v _PMD7 PMD7 `VEuc  1 e 1 @103 ]
+"1801
+[v _PMD8 PMD8 `VEuc  1 e 1 @104 ]
+"2570
+[v _LATA LATA `VEuc  1 e 1 @1214 ]
+"2632
+[v _LATB LATB `VEuc  1 e 1 @1215 ]
+"2694
+[v _LATC LATC `VEuc  1 e 1 @1216 ]
+"2756
+[v _TRISA TRISA `VEuc  1 e 1 @1222 ]
+"2818
+[v _TRISB TRISB `VEuc  1 e 1 @1223 ]
+"2880
+[v _TRISC TRISC `VEuc  1 e 1 @1224 ]
+"2942
+[v _TRISE TRISE `VEuc  1 e 1 @1226 ]
+[s S777 . 1 `uc 1 INT0EDG 1 0 :1:0 
+`uc 1 INT1EDG 1 0 :1:1 
+`uc 1 INT2EDG 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 IPEN 1 0 :1:5 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"3190
+[s S785 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S788 . 1 `S777 1 . 1 0 `S785 1 . 1 0 ]
+[v _INTCON0bits INTCON0bits `VES788  1 e 1 @1238 ]
+"5335
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @173 ]
+"5475
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @175 ]
+"5515
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @176 ]
+"5573
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @177 ]
+"5775
+[v _OSCEN OSCEN `VEuc  1 e 1 @179 ]
+"8943
+[v _C1CONL C1CONL `VEuc  1 e 1 @256 ]
+"9013
+[v _C1CONH C1CONH `VEuc  1 e 1 @257 ]
+[s S362 . 1 `uc 1 WAKFIL 1 0 :1:0 
+`uc 1 WFT 1 0 :2:1 
+`uc 1 BUSY 1 0 :1:3 
+`uc 1 BRSDIS 1 0 :1:4 
+`uc 1 SIDL 1 0 :1:5 
+`uc 1 FRZ 1 0 :1:6 
+`uc 1 ON 1 0 :1:7 
+]
+"9034
+[s S370 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 WFT0 1 0 :1:1 
+`uc 1 WFT1 1 0 :1:2 
+]
+[u S374 . 1 `S362 1 . 1 0 `S370 1 . 1 0 ]
+[v _C1CONHbits C1CONHbits `VES374  1 e 1 @257 ]
+"9084
+[v _C1CONU C1CONU `VEuc  1 e 1 @258 ]
+[s S494 . 1 `uc 1 RTXAT 1 0 :1:0 
+`uc 1 ESIGM 1 0 :1:1 
+`uc 1 SERR2LOM 1 0 :1:2 
+`uc 1 STEF 1 0 :1:3 
+`uc 1 TXQEN 1 0 :1:4 
+`uc 1 OPMOD 1 0 :3:5 
+]
+"9105
+[s S501 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 OPMOD0 1 0 :1:5 
+`uc 1 OPMOD1 1 0 :1:6 
+`uc 1 OPMOD2 1 0 :1:7 
+]
+[u S506 . 1 `S494 1 . 1 0 `S501 1 . 1 0 ]
+[v _C1CONUbits C1CONUbits `VES506  1 e 1 @258 ]
+[s S445 . 1 `uc 1 REQOP 1 0 :3:0 
+`uc 1 ABAT 1 0 :1:3 
+`uc 1 TXBWS 1 0 :4:4 
+]
+"9177
+[s S449 . 1 `uc 1 REQOP0 1 0 :1:0 
+`uc 1 REQOP1 1 0 :1:1 
+`uc 1 REQOP2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 TXBWS0 1 0 :1:4 
+`uc 1 TXBWS1 1 0 :1:5 
+`uc 1 TXBWS2 1 0 :1:6 
+`uc 1 TXBWS3 1 0 :1:7 
+]
+[u S458 . 1 `S445 1 . 1 0 `S449 1 . 1 0 ]
+[v _C1CONTbits C1CONTbits `VES458  1 e 1 @259 ]
+"9232
+[v _C1NBTCFGL C1NBTCFGL `VEuc  1 e 1 @260 ]
+"9296
+[v _C1NBTCFGH C1NBTCFGH `VEuc  1 e 1 @261 ]
+"9360
+[v _C1NBTCFGU C1NBTCFGU `VEuc  1 e 1 @262 ]
+"9430
+[v _C1NBTCFGT C1NBTCFGT `VEuc  1 e 1 @263 ]
+[s S475 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 TXATIF 1 0 :1:2 
+`uc 1 RXOVIF 1 0 :1:3 
+`uc 1 SERRIF 1 0 :1:4 
+`uc 1 CERRIF 1 0 :1:5 
+`uc 1 WAKIF 1 0 :1:6 
+`uc 1 IVMIF 1 0 :1:7 
+]
+"10466
+[u S483 . 1 `S475 1 . 1 0 ]
+[v _C1INTHbits C1INTHbits `VES483  1 e 1 @285 ]
+[s S556 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 TXATIE 1 0 :1:2 
+`uc 1 RXOVIE 1 0 :1:3 
+`uc 1 SERRIE 1 0 :1:4 
+`uc 1 CERRIE 1 0 :1:5 
+`uc 1 WAKIE 1 0 :1:6 
+`uc 1 IVMIE 1 0 :1:7 
+]
+"10561
+[u S564 . 1 `S556 1 . 1 0 ]
+[v _C1INTTbits C1INTTbits `VES564  1 e 1 @287 ]
+[s S539 . 1 `uc 1 EWARN 1 0 :1:0 
+`uc 1 RXWARN 1 0 :1:1 
+`uc 1 TXWARN 1 0 :1:2 
+`uc 1 RXBP 1 0 :1:3 
+`uc 1 TXBP 1 0 :1:4 
+`uc 1 TXBO 1 0 :1:5 
+]
+"12178
+[u S546 . 1 `S539 1 . 1 0 ]
+[v _C1TRECUbits C1TRECUbits `VES546  1 e 1 @310 ]
+"13231
+[v _C1FIFOBA C1FIFOBA `VEul  1 e 4 @332 ]
+"13518
+[v _C1TXQCONL C1TXQCONL `VEuc  1 e 1 @336 ]
+"13559
+[v _C1TXQCONH C1TXQCONH `VEuc  1 e 1 @337 ]
+"13591
+[v _C1TXQCONU C1TXQCONU `VEuc  1 e 1 @338 ]
+"13661
+[v _C1TXQCONT C1TXQCONT `VEuc  1 e 1 @339 ]
+"24715
+[v _RC3PPS RC3PPS `VEuc  1 e 1 @532 ]
+"24965
+[v _CANRXPPS CANRXPPS `VEuc  1 e 1 @573 ]
+"59209
+[v _ANSELA ANSELA `VEuc  1 e 1 @1024 ]
+"59271
+[v _WPUA WPUA `VEuc  1 e 1 @1025 ]
+"59333
+[v _ODCONA ODCONA `VEuc  1 e 1 @1026 ]
+"59395
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @1027 ]
+"59457
+[v _INLVLA INLVLA `VEuc  1 e 1 @1028 ]
+"59705
+[v _ANSELB ANSELB `VEuc  1 e 1 @1032 ]
+"59767
+[v _WPUB WPUB `VEuc  1 e 1 @1033 ]
+"59829
+[v _ODCONB ODCONB `VEuc  1 e 1 @1034 ]
+"59891
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @1035 ]
+"59953
+[v _INLVLB INLVLB `VEuc  1 e 1 @1036 ]
+[s S108 . 1 `uc 1 IOCBP0 1 0 :1:0 
+`uc 1 IOCBP1 1 0 :1:1 
+`uc 1 IOCBP2 1 0 :1:2 
+`uc 1 IOCBP3 1 0 :1:3 
+`uc 1 IOCBP4 1 0 :1:4 
+`uc 1 IOCBP5 1 0 :1:5 
+`uc 1 IOCBP6 1 0 :1:6 
+`uc 1 IOCBP7 1 0 :1:7 
+]
+"60032
+[u S117 . 1 `S108 1 . 1 0 ]
+"60032
+"60032
+[v _IOCBPbits IOCBPbits `VES117  1 e 1 @1037 ]
+[s S87 . 1 `uc 1 IOCBN0 1 0 :1:0 
+`uc 1 IOCBN1 1 0 :1:1 
+`uc 1 IOCBN2 1 0 :1:2 
+`uc 1 IOCBN3 1 0 :1:3 
+`uc 1 IOCBN4 1 0 :1:4 
+`uc 1 IOCBN5 1 0 :1:5 
+`uc 1 IOCBN6 1 0 :1:6 
+`uc 1 IOCBN7 1 0 :1:7 
+]
+"60094
+[u S96 . 1 `S87 1 . 1 0 ]
+"60094
+"60094
+[v _IOCBNbits IOCBNbits `VES96  1 e 1 @1038 ]
+[s S66 . 1 `uc 1 IOCBF0 1 0 :1:0 
+`uc 1 IOCBF1 1 0 :1:1 
+`uc 1 IOCBF2 1 0 :1:2 
+`uc 1 IOCBF3 1 0 :1:3 
+`uc 1 IOCBF4 1 0 :1:4 
+`uc 1 IOCBF5 1 0 :1:5 
+`uc 1 IOCBF6 1 0 :1:6 
+`uc 1 IOCBF7 1 0 :1:7 
+]
+"60156
+[u S75 . 1 `S66 1 . 1 0 ]
+"60156
+"60156
+[v _IOCBFbits IOCBFbits `VES75  1 e 1 @1039 ]
+"60201
+[v _ANSELC ANSELC `VEuc  1 e 1 @1040 ]
+"60263
+[v _WPUC WPUC `VEuc  1 e 1 @1041 ]
+"60325
+[v _ODCONC ODCONC `VEuc  1 e 1 @1042 ]
+"60387
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @1043 ]
+"60449
+[v _INLVLC INLVLC `VEuc  1 e 1 @1044 ]
+"60697
+[v _WPUE WPUE `VEuc  1 e 1 @1057 ]
+"60718
+[v _INLVLE INLVLE `VEuc  1 e 1 @1060 ]
+"83 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[v _DLC_BYTES DLC_BYTES `C[9]uc  1 s 9 DLC_BYTES ]
+"53 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/pin_manager.c
+[v _data data `[8]i  1 e 16 0 ]
+"55
+[v _IOCBF0_InterruptHandler IOCBF0_InterruptHandler `*.38(v  1 e 3 0 ]
+"56
+[v _IOCBF1_InterruptHandler IOCBF1_InterruptHandler `*.38(v  1 e 3 0 ]
+"57
+[v _IOCBF2_InterruptHandler IOCBF2_InterruptHandler `*.38(v  1 e 3 0 ]
+"58
+[v _IOCBF3_InterruptHandler IOCBF3_InterruptHandler `*.38(v  1 e 3 0 ]
+"59
+[v _IOCBF4_InterruptHandler IOCBF4_InterruptHandler `*.38(v  1 e 3 0 ]
+"16 C:\Users\ll790121\MPLABXProjects\HID_R0.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"58
+} 0
+"50 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"57
+} 0
+"73
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+{
+"93
+} 0
+"62 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"166
+} 0
+"347
+[v _IOCBF4_SetInterruptHandler IOCBF4_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF4_SetInterruptHandler@InterruptHandler InterruptHandler `*.38(v  1 p 3 0 ]
+"349
+} 0
+"314
+[v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF3_SetInterruptHandler@InterruptHandler InterruptHandler `*.38(v  1 p 3 0 ]
+"316
+} 0
+"281
+[v _IOCBF2_SetInterruptHandler IOCBF2_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF2_SetInterruptHandler@InterruptHandler InterruptHandler `*.38(v  1 p 3 0 ]
+"283
+} 0
+"248
+[v _IOCBF1_SetInterruptHandler IOCBF1_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF1_SetInterruptHandler@InterruptHandler InterruptHandler `*.38(v  1 p 3 0 ]
+"250
+} 0
+"215
+[v _IOCBF0_SetInterruptHandler IOCBF0_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF0_SetInterruptHandler@InterruptHandler InterruptHandler `*.38(v  1 p 3 0 ]
+"217
+} 0
+"59 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"71
+} 0
+"52 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+{
+"56
+} 0
+"120 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
+{
+"149
+} 0
+"87
+[v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
+{
+"101
+} 0
+"151
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E22688  1 e 1 0 ]
+{
+[v CAN1_OperationModeSet@requestMode requestMode `CE22678  1 p 1 wreg ]
+"153
+[v CAN1_OperationModeSet@status status `E22688  1 a 1 1 ]
+"154
+[v CAN1_OperationModeSet@opMode opMode `E22678  1 a 1 0 ]
+"151
+[v CAN1_OperationModeSet@requestMode requestMode `CE22678  1 p 1 wreg ]
+"153
+[v CAN1_OperationModeSet@requestMode requestMode `CE22678  1 p 1 2 ]
+"178
+} 0
+"180
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E22678  1 e 1 0 ]
+{
+"183
+} 0
+"103
+[v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
+{
+"117
+} 0
+"58 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `IIH(v  1 e 1 0 ]
+{
+"69
+} 0
+"168 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+{
+"195
+} 0
+"332
+[v _IOCBF4_ISR IOCBF4_ISR `(v  1 e 1 0 ]
+{
+"342
+} 0
+"354
+[v _IOCBF4_DefaultInterruptHandler IOCBF4_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"360
+} 0
+"299
+[v _IOCBF3_ISR IOCBF3_ISR `(v  1 e 1 0 ]
+{
+"309
+} 0
+"321
+[v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"327
+} 0
+"266
+[v _IOCBF2_ISR IOCBF2_ISR `(v  1 e 1 0 ]
+{
+"276
+} 0
+"288
+[v _IOCBF2_DefaultInterruptHandler IOCBF2_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"294
+} 0
+"233
+[v _IOCBF1_ISR IOCBF1_ISR `(v  1 e 1 0 ]
+{
+"243
+} 0
+"255
+[v _IOCBF1_DefaultInterruptHandler IOCBF1_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"261
+} 0
+"200
+[v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
+{
+"210
+} 0
+"222
+[v _IOCBF0_DefaultInterruptHandler IOCBF0_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"228
+} 0
+"266 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[v _CAN1_Transmit CAN1_Transmit `(E22547  1 e 1 0 ]
+{
+[v CAN1_Transmit@fifoChannel fifoChannel `CE22716  1 p 1 wreg ]
+"275
+[v CAN1_Transmit@txFifoObj txFifoObj `*.39uc  1 a 2 25 ]
+"268
+[v CAN1_Transmit@status status `E22672  1 a 1 24 ]
+"266
+[v CAN1_Transmit@fifoChannel fifoChannel `CE22716  1 p 1 wreg ]
+[s S24 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+[u S30 . 1 `uc 1 msgfields 1 0 `S24 1 . 1 0 ]
+[s S33 . 7 `ul 1 msgId 4 0 `S30 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v CAN1_Transmit@txCanMsg txCanMsg `*.39S33  1 p 2 22 ]
+[v CAN1_Transmit@fifoChannel fifoChannel `CE22716  1 p 1 27 ]
+"286
+} 0
+"186
+[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
+{
+[v isTxChannel@channel channel `uc  1 p 1 wreg ]
+[v isTxChannel@channel channel `uc  1 p 1 wreg ]
+"188
+[v isTxChannel@channel channel `uc  1 p 1 1 ]
+"189
+} 0
+"196
+[v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
+{
+"198
+[v WriteMessageToFifo@msgId msgId `ul  1 a 4 18 ]
+"199
+[v WriteMessageToFifo@status status `uc  1 a 1 17 ]
+"196
+[v WriteMessageToFifo@txFifoObj txFifoObj `*.39uc  1 p 2 11 ]
+[s S24 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+[u S30 . 1 `uc 1 msgfields 1 0 `S24 1 . 1 0 ]
+[s S33 . 7 `ul 1 msgId 4 0 `S30 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v WriteMessageToFifo@txCanMsg txCanMsg `*.39S33  1 p 2 13 ]
+"235
+} 0
+"4 C:\Program Files\Microchip\xc8\v2.50\pic\sources\c99\common\memcpy.c
+[v _memcpy memcpy `(*.39v  1 e 3 0 ]
+{
+"8
+[v memcpy@s s `*.39Cuc  1 a 2 8 ]
+"7
+[v memcpy@d d `*.39uc  1 a 2 6 ]
+"9
+[v memcpy@tmp tmp `uc  1 a 1 10 ]
+"4
+[v memcpy@d1 d1 `*.39v  1 p 2 0 ]
+[v memcpy@s1 s1 `*.39Cv  1 p 2 2 ]
+[v memcpy@n n `ui  1 p 2 4 ]
+"18
+} 0
+"237 C:\Users\ll790121\MPLABXProjects\HID_R0.X\mcc_generated_files/can1.c
+[v _ValidateTransmission ValidateTransmission `(E22672  1 s 1 ValidateTransmission ]
+{
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
+[s S24 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+"240
+[u S30 . 1 `uc 1 msgfields 1 0 `S24 1 . 1 0 ]
+[v ValidateTransmission@field field `S30  1 a 1 8 ]
+"239
+[v ValidateTransmission@txMsgStatus txMsgStatus `E22672  1 a 1 7 ]
+"237
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
+[s S33 . 7 `ul 1 msgId 4 0 `S30 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v ValidateTransmission@txCanMsg txCanMsg `*.39S33  1 p 2 1 ]
+"239
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 6 ]
+"264
+} 0
+"180
+[v i2_CAN1_OperationModeGet CAN1_OperationModeGet `(E22678  1 e 1 0 ]
+{
+"183
+} 0
+"191
+[v _GetTxFifoStatus GetTxFifoStatus `(E22693  1 s 1 GetTxFifoStatus ]
+{
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
+"193
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 0 ]
+"194
+} 0
